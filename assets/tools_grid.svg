@@ -54,7 +54,7 @@
       <rect x="10" y="4" width="2" height="2" fill="#00f0ff"/>
       <rect x="10" y="10" width="2" height="2" fill="#00f0ff"/>
   </g>
-  <text x="364" y="73" fill="#e2e8f0" font-size="14" font-weight="700">C11 / 17</text>
+  <text x="364" y="73" fill="#e2e8f0" font-size="14" font-weight="700">C</text>
   <rect x="592" y="44" width="272" height="48" fill="#121320" stroke="#1e293b"/>
   <rect x="592" y="44" width="272" height="1" fill="#273047"/>
   <g transform="translate(606, 54) scale(1.75)" shape-rendering="crispEdges">
@@ -103,7 +103,7 @@
       <rect x="6" y="7" width="4" height="3" fill="#00f0ff"/>
       <rect x="7" y="8" width="2" height="1" fill="#080a10"/>
   </g>
-  <text x="364" y="131" fill="#e2e8f0" font-size="14" font-weight="700">STM32H7</text>
+  <text x="364" y="131" fill="#e2e8f0" font-size="14" font-weight="700">STM32</text>
   <rect x="592" y="102" width="272" height="48" fill="#121320" stroke="#1e293b"/>
   <rect x="592" y="102" width="272" height="1" fill="#273047"/>
   <g transform="translate(606, 112) scale(1.75)" shape-rendering="crispEdges">
@@ -123,61 +123,16 @@
   <rect x="24" y="160" width="272" height="48" fill="#121320" stroke="#1e293b"/>
   <rect x="24" y="160" width="272" height="1" fill="#273047"/>
   <g transform="translate(38, 170) scale(1.75)" shape-rendering="crispEdges">
-      <rect x="9" y="2" width="2" height="1" fill="#8ef9ff"/>
-      <rect x="8" y="3" width="3" height="1" fill="#00f0ff"/>
-      <rect x="7" y="4" width="3" height="1" fill="#00f0ff"/>
-      <rect x="6" y="5" width="4" height="1" fill="#00f0ff"/>
-      <rect x="5" y="6" width="4" height="1" fill="#00f0ff"/>
-      <rect x="4" y="7" width="5" height="1" fill="#00f0ff"/>
-      <rect x="3" y="8" width="7" height="2" fill="#00f0ff"/>
-      <rect x="2" y="10" width="9" height="1" fill="#00f0ff"/>
-      <rect x="8" y="3" width="1" height="1" fill="#8ef9ff"/>
-      <rect x="7" y="4" width="1" height="1" fill="#8ef9ff"/>
-      <rect x="6" y="5" width="1" height="1" fill="#8ef9ff"/>
-      <rect x="5" y="6" width="1" height="1" fill="#8ef9ff"/>
-      <rect x="4" y="7" width="1" height="2" fill="#8ef9ff"/>
-      <rect x="1" y="11" width="14" height="1" fill="#00b4d8"/>
-      <rect x="2" y="13" width="3" height="1" fill="#ff2a6d"/>
-      <rect x="6" y="12" width="4" height="1" fill="#fcee0a"/>
-      <rect x="11" y="13" width="3" height="1" fill="#ff2a6d"/>
-  </g>
-  <text x="80" y="189" fill="#e2e8f0" font-size="14" font-weight="700">Wireshark / PCAP</text>
-  <rect x="308" y="160" width="272" height="48" fill="#121320" stroke="#1e293b"/>
-  <rect x="308" y="160" width="272" height="1" fill="#273047"/>
-  <g transform="translate(322, 170) scale(1.75)" shape-rendering="crispEdges">
-      <rect x="2" y="1" width="12" height="2" fill="#00f0ff"/>
-      <rect x="12" y="1" width="2" height="2" fill="#fcee0a"/>
-      <rect x="2" y="3" width="2" height="6" fill="#00f0ff"/>
-      <rect x="12" y="3" width="2" height="6" fill="#00f0ff"/>
-      <rect x="3" y="9" width="2" height="2" fill="#00f0ff"/>
-      <rect x="11" y="9" width="2" height="2" fill="#00f0ff"/>
-      <rect x="4" y="11" width="2" height="2" fill="#00f0ff"/>
-      <rect x="10" y="11" width="2" height="2" fill="#00f0ff"/>
-      <rect x="6" y="13" width="4" height="2" fill="#00f0ff"/>
-      <rect x="4" y="3" width="8" height="6" fill="#080a10"/>
-      <rect x="5" y="9" width="6" height="2" fill="#080a10"/>
-      <rect x="6" y="11" width="4" height="2" fill="#080a10"/>
-      <rect x="5" y="7" width="2" height="2" fill="#10b981"/>
-      <rect x="6" y="8" width="2" height="2" fill="#10b981"/>
-      <rect x="7" y="9" width="2" height="2" fill="#10b981"/>
-      <rect x="8" y="7" width="2" height="2" fill="#10b981"/>
-      <rect x="9" y="6" width="2" height="2" fill="#10b981"/>
-      <rect x="10" y="5" width="2" height="2" fill="#10b981"/>
-  </g>
-  <text x="364" y="189" fill="#e2e8f0" font-size="14" font-weight="700">GTest / ASan</text>
-  <rect x="592" y="160" width="272" height="48" fill="#121320" stroke="#1e293b"/>
-  <rect x="592" y="160" width="272" height="1" fill="#273047"/>
-  <g transform="translate(606, 170) scale(1.75)" shape-rendering="crispEdges">
       <rect x="7" y="2" width="2" height="4" fill="#ff2a6d"/>
       <rect x="5" y="6" width="6" height="3" fill="#00f0ff"/>
       <rect x="3" y="9" width="4" height="4" fill="#00f0ff"/>
       <rect x="9" y="9" width="4" height="4" fill="#fcee0a"/>
       <rect x="5" y="12" width="6" height="2" fill="#ff2a6d"/>
   </g>
-  <text x="648" y="189" fill="#e2e8f0" font-size="14" font-weight="700">CMake / Ninja</text>
-  <rect x="24" y="218" width="272" height="48" fill="#121320" stroke="#1e293b"/>
-  <rect x="24" y="218" width="272" height="1" fill="#273047"/>
-  <g transform="translate(38, 228) scale(1.75)" shape-rendering="crispEdges">
+  <text x="80" y="189" fill="#e2e8f0" font-size="14" font-weight="700">CMake</text>
+  <rect x="308" y="160" width="272" height="48" fill="#121320" stroke="#1e293b"/>
+  <rect x="308" y="160" width="272" height="1" fill="#273047"/>
+  <g transform="translate(322, 170) scale(1.75)" shape-rendering="crispEdges">
       <rect x="7" y="1" width="2" height="2" fill="#fcee0a"/>
       <rect x="7" y="13" width="2" height="2" fill="#fcee0a"/>
       <rect x="1" y="7" width="2" height="2" fill="#fcee0a"/>
@@ -193,20 +148,37 @@
       <rect x="6" y="7" width="4" height="2" fill="#00f0ff"/>
       <rect x="7" y="7" width="2" height="2" fill="#ff2a6d"/>
   </g>
-  <text x="80" y="247" fill="#e2e8f0" font-size="14" font-weight="700">GCC / Clang / GDB</text>
-  <rect x="308" y="218" width="272" height="48" fill="#121320" stroke="#1e293b"/>
-  <rect x="308" y="218" width="272" height="1" fill="#273047"/>
-  <g transform="translate(322, 228) scale(1.75)" shape-rendering="crispEdges">
+  <text x="364" y="189" fill="#e2e8f0" font-size="14" font-weight="700">GCC / GDB</text>
+  <rect x="592" y="160" width="272" height="48" fill="#121320" stroke="#1e293b"/>
+  <rect x="592" y="160" width="272" height="1" fill="#273047"/>
+  <g transform="translate(606, 170) scale(1.75)" shape-rendering="crispEdges">
       <rect x="4" y="3" width="2" height="10" fill="#ff2a6d"/>
       <rect x="3" y="3" width="4" height="2" fill="#ff2a6d"/>
       <rect x="3" y="11" width="4" height="2" fill="#ff2a6d"/>
       <rect x="6" y="7" width="4" height="2" fill="#00f0ff"/>
       <rect x="10" y="5" width="3" height="4" fill="#00f0ff"/>
   </g>
-  <text x="364" y="247" fill="#e2e8f0" font-size="14" font-weight="700">Git / CI</text>
-  <rect x="592" y="218" width="272" height="48" fill="#121320" stroke="#1e293b"/>
-  <rect x="592" y="218" width="272" height="1" fill="#273047"/>
-  <g transform="translate(606, 228) scale(1.75)" shape-rendering="crispEdges">
+  <text x="648" y="189" fill="#e2e8f0" font-size="14" font-weight="700">Git</text>
+  <rect x="24" y="218" width="272" height="48" fill="#121320" stroke="#1e293b"/>
+  <rect x="24" y="218" width="272" height="1" fill="#273047"/>
+  <g transform="translate(38, 228) scale(1.75)" shape-rendering="crispEdges">
+      <rect x="11" y="1" width="2" height="14" fill="#8ef9ff"/>
+      <rect x="12" y="2" width="2" height="12" fill="#00f0ff"/>
+      <rect x="9" y="2" width="2" height="2" fill="#00f0ff"/>
+      <rect x="7" y="4" width="2" height="2" fill="#00f0ff"/>
+      <rect x="5" y="6" width="2" height="4" fill="#00f0ff"/>
+      <rect x="7" y="10" width="2" height="2" fill="#00f0ff"/>
+      <rect x="9" y="12" width="2" height="2" fill="#00f0ff"/>
+      <rect x="3" y="4" width="2" height="2" fill="#00b4d8"/>
+      <rect x="2" y="5" width="2" height="1" fill="#00b4d8"/>
+      <rect x="3" y="10" width="2" height="2" fill="#00b4d8"/>
+      <rect x="2" y="10" width="2" height="1" fill="#00b4d8"/>
+      <rect x="4" y="7" width="2" height="2" fill="#ff2a6d"/>
+  </g>
+  <text x="80" y="247" fill="#e2e8f0" font-size="14" font-weight="700">VS Code</text>
+  <rect x="308" y="218" width="272" height="48" fill="#121320" stroke="#1e293b"/>
+  <rect x="308" y="218" width="272" height="1" fill="#273047"/>
+  <g transform="translate(322, 228) scale(1.75)" shape-rendering="crispEdges">
       <rect x="4" y="1" width="9" height="1" fill="#00f0ff"/>
       <rect x="2" y="2" width="12" height="2" fill="#00f0ff"/>
       <rect x="1" y="4" width="14" height="8" fill="#00f0ff"/>
@@ -221,6 +193,19 @@
       <rect x="4" y="10" width="2" height="2" fill="#e2e8f0"/>
       <rect x="5" y="11" width="3" height="1" fill="#e2e8f0"/>
   </g>
-  <text x="648" y="247" fill="#e2e8f0" font-size="14" font-weight="700">Linux (Fedora)</text>
+  <text x="364" y="247" fill="#e2e8f0" font-size="14" font-weight="700">Linux (Fedora)</text>
+  <rect x="592" y="218" width="272" height="48" fill="#121320" stroke="#1e293b"/>
+  <rect x="592" y="218" width="272" height="1" fill="#273047"/>
+  <g transform="translate(606, 228) scale(1.75)" shape-rendering="crispEdges">
+      <rect x="1" y="2" width="14" height="12" fill="#273047"/>
+      <rect x="2" y="3" width="12" height="10" fill="#080a10"/>
+      <rect x="3" y="5" width="2" height="1" fill="#00f0ff"/>
+      <rect x="4" y="6" width="2" height="1" fill="#00f0ff"/>
+      <rect x="5" y="7" width="2" height="2" fill="#00f0ff"/>
+      <rect x="4" y="9" width="2" height="1" fill="#00f0ff"/>
+      <rect x="3" y="10" width="2" height="1" fill="#00f0ff"/>
+      <rect x="8" y="10" width="5" height="2" fill="#fcee0a"/>
+  </g>
+  <text x="648" y="247" fill="#e2e8f0" font-size="14" font-weight="700">Bash / Shell</text>
   <rect x="12" y="36" width="864" height="238" fill="url(#scan)"/>
 </svg>

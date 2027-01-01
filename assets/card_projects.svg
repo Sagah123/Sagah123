@@ -23,9 +23,9 @@
   <rect x="2" y="2" width="434" height="26" fill="url(#tb)"/>
   <rect x="2" y="27" width="434" height="1" fill="#273047"/>
   <rect x="11" y="11" width="7" height="7" fill="#ff2a6d"/>
-  <text x="25" y="19" fill="#cbd5e1" font-size="11.5" font-weight="700">PROJECTS // SHIPPED &amp; NEXT</text>
+  <text x="25" y="19" fill="#cbd5e1" font-size="11.5" font-weight="700">PROJECTS // PERSONAL REPOS</text>
   <rect x="344" y="6" width="84" height="17" fill="#210d17" stroke="#ff2a6d" stroke-width="1"/>
-  <text x="386.0" y="18" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">C++20 · MIT</text>
+  <text x="386.0" y="18" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">C++20 · OSS</text>
 
   <!-- Inset panel -->
   <rect x="10" y="34" width="418" height="152" fill="#080a10"/>
@@ -41,17 +41,17 @@
 
   <!-- Technical highlights -->
   <text x="22" y="81" fill="#ff2a6d" font-size="11" font-weight="700">&gt;</text>
-  <text x="35" y="81" font-size="11"><tspan fill="#e2e8f0">WireSpec&#160;</tspan><tspan fill="#fcee0a" font-weight="700">[BUILDING]</tspan><tspan fill="#e2e8f0">: TOML -&gt; C++20 + Lua</tspan></text>
-  <text x="35" y="100" font-size="11"><tspan fill="#94a3b8">zero-alloc parser == tshark ASan/UBSan CI</tspan></text>
+  <text x="35" y="81" font-size="11"><tspan fill="#e2e8f0">Chip-8-emulator: C++20 / SDL3 / CMake VM</tspan></text>
+  <text x="35" y="100" font-size="11"><tspan fill="#94a3b8">35+ opcodes, 500 Hz CPU + 60 Hz timers</tspan></text>
   <text x="22" y="119" fill="#ff2a6d" font-size="11" font-weight="700">&gt;</text>
-  <text x="35" y="119" font-size="11"><tspan fill="#e2e8f0">Chip-8-emulator: C++20 / SDL3 / CMake VM</tspan></text>
+  <text x="35" y="119" font-size="11"><tspan fill="#e2e8f0">dota2-auto-accept: Win32 API utility (C++)</tspan></text>
   <text x="22" y="138" fill="#ff2a6d" font-size="11" font-weight="700">&gt;</text>
-  <text x="35" y="138" font-size="11"><tspan fill="#e2e8f0">dota2-auto-accept: Win32 API utility (C++)</tspan></text>
+  <text x="35" y="138" font-size="11"><tspan fill="#e2e8f0">More projects in progress...</tspan></text>
 
   <!-- Footer status bar -->
   <line x1="22" y1="154" x2="416" y2="154" stroke="#1e293b" stroke-dasharray="4 4"/>
   <rect x="22" y="166" width="5" height="5" fill="#94a3b8"/>
-  <text x="32" y="172" fill="#94a3b8" font-size="10" font-weight="700">EXTENSIBLE SLOT</text>
+  <text x="32" y="172" fill="#94a3b8" font-size="10" font-weight="700">ACTIVE REPOS</text>
   <text x="416" y="172" fill="#00f0ff" font-size="10" font-weight="700" text-anchor="end">ALL REPOS -&gt;</text>
 
   <!-- CRT scanlines -->

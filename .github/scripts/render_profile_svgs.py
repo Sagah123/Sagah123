@@ -82,24 +82,24 @@ TERMINAL_CONFIG = {
     "rows": [
         {
             "key": "role",
-            "value": "Firmware & Systems Engineer @ Hyperloop UPV",
+            "value": "Firmware & Systems @ Hyperloop UPV",
             "highlight": "Hyperloop UPV",
             "highlight_color": CYAN,
             "color": TEXT_BRIGHT,
         },
         {
             "key": "focus",
-            "value": "Zero-copy C++20/23, LwIP TCP/UDP, binary protocols",
+            "value": "C++20/23, bare-metal STM32, LwIP TCP/UDP",
             "color": TEXT_BRIGHT,
         },
         {
-            "key": "verify",
-            "value": "Wireshark/PCAP, GTest + ASan/UBSan, Linux net",
+            "key": "stack",
+            "value": "Zero-copy protocols, Odin, Python, Linux",
             "color": TEXT_BRIGHT,
         },
         {
             "key": "loc/os",
-            "value": "Valencia, ES (EN/ES/RU) \u00b7 Fedora 44 / Windows",
+            "value": "Valencia, ES (EN/ES/RU) \u00b7 Fedora / Windows",
             "color": TEXT_SOFT,
         },
     ],
@@ -117,17 +117,17 @@ BTN_PRS_CONFIG = {
 # 12 tools -> 4 rows x 3 columns (888x286)
 TOOLS_CONFIG: list[dict[str, str]] = [
     {"label": "C++20 / 23", "icon": "cpp"},
-    {"label": "C11 / 17", "icon": "c"},
+    {"label": "C", "icon": "c"},
     {"label": "Python", "icon": "python"},
     {"label": "Odin", "icon": "odin"},
-    {"label": "STM32H7", "icon": "stm32"},
+    {"label": "STM32", "icon": "stm32"},
     {"label": "LwIP / TCP-UDP", "icon": "lwip"},
-    {"label": "Wireshark / PCAP", "icon": "wireshark"},
-    {"label": "GTest / ASan", "icon": "gtest"},
-    {"label": "CMake / Ninja", "icon": "cmake"},
-    {"label": "GCC / Clang / GDB", "icon": "gcc"},
-    {"label": "Git / CI", "icon": "git"},
+    {"label": "CMake", "icon": "cmake"},
+    {"label": "GCC / GDB", "icon": "gcc"},
+    {"label": "Git", "icon": "git"},
+    {"label": "VS Code", "icon": "vscode"},
     {"label": "Linux (Fedora)", "icon": "fedora"},
+    {"label": "Bash / Shell", "icon": "shell"},
 ]
 
 
@@ -160,7 +160,7 @@ SHOWCASE_CARDS: list[ShowcaseCard] = [
         badge_bg="#181608",
         badge_border=CYAN,
         led_color=CYAN,
-        tag_text="C++23 \u00b7 LwIP \u00b7 GTest",
+        tag_text="C++23 \u00b7 LwIP \u00b7 STM32",
         tag_color=CYAN,
         tag_bg="#0b1f2a",
         repo_label="Hyperloop-UPV/ST-LIB",
@@ -168,7 +168,7 @@ SHOWCASE_CARDS: list[ShowcaseCard] = [
             "> Bit-packed 13b/3b protection wire protocol",
             "> Raw LwIP tcp_pcb PacketTransport + RTC sync",
             "> Split urgent/normal fault queues (PR #701)",
-            "> Host GoogleTest + ASan/UBSan (+847/-353)",
+            "> Host simulator unit tests (+847/-353)",
         ),
         status_text="OPEN \u00b7 READY FOR CODEGEN",
         status_color=YELLOW,
@@ -223,8 +223,8 @@ SHOWCASE_CARDS: list[ShowcaseCard] = [
     ),
     ShowcaseCard(
         filename="card_projects.svg",
-        title="PROJECTS // SHIPPED & NEXT",
-        badge_text="C++20 \u00b7 MIT",
+        title="PROJECTS // PERSONAL REPOS",
+        badge_text="C++20 \u00b7 OSS",
         badge_color=TEXT_BRIGHT,
         badge_bg="#210d17",
         badge_border=MAGENTA,
@@ -234,12 +234,12 @@ SHOWCASE_CARDS: list[ShowcaseCard] = [
         tag_bg="#210d17",
         repo_label="github.com/Sagah123",
         lines=(
-            "> WireSpec [BUILDING]: TOML -> C++20 + Lua",
-            "  zero-alloc parser == tshark ASan/UBSan CI",
             "> Chip-8-emulator: C++20 / SDL3 / CMake VM",
+            "  35+ opcodes, 500 Hz CPU + 60 Hz timers",
             "> dota2-auto-accept: Win32 API utility (C++)",
+            "> More projects in progress...",
         ),
-        status_text="EXTENSIBLE SLOT",
+        status_text="ACTIVE REPOS",
         status_color=TEXT_MUTED,
         cta_text="ALL REPOS ->",
         accent_color=MAGENTA,
@@ -337,41 +337,26 @@ PIXEL_ICONS: dict[str, str] = {
       <rect x="4" y="9" width="2" height="6" fill="#fcee0a"/>
       <rect x="2" y="10" width="2" height="4" fill="#fcee0a"/>
       <rect x="1" y="11" width="1" height="2" fill="#fcee0a"/>""",
-    "wireshark": """      <rect x="9" y="2" width="2" height="1" fill="#8ef9ff"/>
-      <rect x="8" y="3" width="3" height="1" fill="#00f0ff"/>
-      <rect x="7" y="4" width="3" height="1" fill="#00f0ff"/>
-      <rect x="6" y="5" width="4" height="1" fill="#00f0ff"/>
-      <rect x="5" y="6" width="4" height="1" fill="#00f0ff"/>
-      <rect x="4" y="7" width="5" height="1" fill="#00f0ff"/>
-      <rect x="3" y="8" width="7" height="2" fill="#00f0ff"/>
-      <rect x="2" y="10" width="9" height="1" fill="#00f0ff"/>
-      <rect x="8" y="3" width="1" height="1" fill="#8ef9ff"/>
-      <rect x="7" y="4" width="1" height="1" fill="#8ef9ff"/>
-      <rect x="6" y="5" width="1" height="1" fill="#8ef9ff"/>
-      <rect x="5" y="6" width="1" height="1" fill="#8ef9ff"/>
-      <rect x="4" y="7" width="1" height="2" fill="#8ef9ff"/>
-      <rect x="1" y="11" width="14" height="1" fill="#00b4d8"/>
-      <rect x="2" y="13" width="3" height="1" fill="#ff2a6d"/>
-      <rect x="6" y="12" width="4" height="1" fill="#fcee0a"/>
-      <rect x="11" y="13" width="3" height="1" fill="#ff2a6d"/>""",
-    "gtest": """      <rect x="2" y="1" width="12" height="2" fill="#00f0ff"/>
-      <rect x="12" y="1" width="2" height="2" fill="#fcee0a"/>
-      <rect x="2" y="3" width="2" height="6" fill="#00f0ff"/>
-      <rect x="12" y="3" width="2" height="6" fill="#00f0ff"/>
-      <rect x="3" y="9" width="2" height="2" fill="#00f0ff"/>
-      <rect x="11" y="9" width="2" height="2" fill="#00f0ff"/>
-      <rect x="4" y="11" width="2" height="2" fill="#00f0ff"/>
-      <rect x="10" y="11" width="2" height="2" fill="#00f0ff"/>
-      <rect x="6" y="13" width="4" height="2" fill="#00f0ff"/>
-      <rect x="4" y="3" width="8" height="6" fill="#080a10"/>
-      <rect x="5" y="9" width="6" height="2" fill="#080a10"/>
-      <rect x="6" y="11" width="4" height="2" fill="#080a10"/>
-      <rect x="5" y="7" width="2" height="2" fill="#10b981"/>
-      <rect x="6" y="8" width="2" height="2" fill="#10b981"/>
-      <rect x="7" y="9" width="2" height="2" fill="#10b981"/>
-      <rect x="8" y="7" width="2" height="2" fill="#10b981"/>
-      <rect x="9" y="6" width="2" height="2" fill="#10b981"/>
-      <rect x="10" y="5" width="2" height="2" fill="#10b981"/>""",
+    "vscode": """      <rect x="11" y="1" width="2" height="14" fill="#8ef9ff"/>
+      <rect x="12" y="2" width="2" height="12" fill="#00f0ff"/>
+      <rect x="9" y="2" width="2" height="2" fill="#00f0ff"/>
+      <rect x="7" y="4" width="2" height="2" fill="#00f0ff"/>
+      <rect x="5" y="6" width="2" height="4" fill="#00f0ff"/>
+      <rect x="7" y="10" width="2" height="2" fill="#00f0ff"/>
+      <rect x="9" y="12" width="2" height="2" fill="#00f0ff"/>
+      <rect x="3" y="4" width="2" height="2" fill="#00b4d8"/>
+      <rect x="2" y="5" width="2" height="1" fill="#00b4d8"/>
+      <rect x="3" y="10" width="2" height="2" fill="#00b4d8"/>
+      <rect x="2" y="10" width="2" height="1" fill="#00b4d8"/>
+      <rect x="4" y="7" width="2" height="2" fill="#ff2a6d"/>""",
+    "shell": """      <rect x="1" y="2" width="14" height="12" fill="#273047"/>
+      <rect x="2" y="3" width="12" height="10" fill="#080a10"/>
+      <rect x="3" y="5" width="2" height="1" fill="#00f0ff"/>
+      <rect x="4" y="6" width="2" height="1" fill="#00f0ff"/>
+      <rect x="5" y="7" width="2" height="2" fill="#00f0ff"/>
+      <rect x="4" y="9" width="2" height="1" fill="#00f0ff"/>
+      <rect x="3" y="10" width="2" height="1" fill="#00f0ff"/>
+      <rect x="8" y="10" width="5" height="2" fill="#fcee0a"/>""",
     "fedora": """      <rect x="4" y="1" width="9" height="1" fill="#00f0ff"/>
       <rect x="2" y="2" width="12" height="2" fill="#00f0ff"/>
       <rect x="1" y="4" width="14" height="8" fill="#00f0ff"/>

@@ -36,17 +36,16 @@
 | Target | Status | Scope |
 | :--- | :---: | :--- |
 | [Hyperloop-UPV/ST-LIB#697](https://github.com/Hyperloop-UPV/ST-LIB/pull/697) | `OPEN` | ADJv3 Packets &amp; Orders rewrite — composition, zero-heap, zero-vtable, LwIP TCP/UDP framing &amp; ABI spec |
-| [Hyperloop-UPV/ST-LIB#694](https://github.com/Hyperloop-UPV/ST-LIB/pull/694) | `OPEN` | ADJv3 Protections — bit-packed 13b/3b wire protocol, raw LwIP `tcp_pcb` transport, RTC sync, GTest + ASan/UBSan |
+| [Hyperloop-UPV/ST-LIB#694](https://github.com/Hyperloop-UPV/ST-LIB/pull/694) | `OPEN` | ADJv3 Protections — bit-packed 13b/3b wire protocol, raw LwIP `tcp_pcb` transport, RTC sync, host unit tests |
 | [Hyperloop-UPV/ST-LIB#701](https://github.com/Hyperloop-UPV/ST-LIB/pull/701) | `OPEN` | Split protection buffer into urgent/normal fault queues and remove overwrites |
 | [Hyperloop-UPV/ST-LIB#689](https://github.com/Hyperloop-UPV/ST-LIB/pull/689) | `MERGED` | STM32H7 PWM duty cycle preservation on init (`TIMx->CCRx` compile-time `if constexpr` channel reader) |
 | [Hyperloop-UPV/ST-LIB#692](https://github.com/Hyperloop-UPV/ST-LIB/pull/692) | `MERGED` | ADJv3 Protections integration (foundation branch merge) |
 | [Hyperloop-UPV/ST-LIB#693](https://github.com/Hyperloop-UPV/ST-LIB/pull/693) | `MERGED` | ADJv3 Protections integration (follow-up branch merge) |
 | [Hyperloop-UPV/Hyper-fw-cli#1](https://github.com/Hyperloop-UPV/Hyper-fw-cli/pull/1) | `MERGED` | `hyper clean` CLI command (Odin v0.3.0) — arena `temp_allocator` + STM32CubeH7 `git sparse-checkout` |
 
-#### Personal Systems &amp; Tooling Repositories
+#### Personal Repositories
 
 - [Sagah123/Chip-8-emulator](https://github.com/Sagah123/Chip-8-emulator) — C++20 / SDL3 / CMake CHIP-8 virtual machine
 - [Sagah123/dota2-auto-accept](https://github.com/Sagah123/dota2-auto-accept) — Win32 API utility (C++)
-- **WireSpec** *(building)* — TOML &rarr; C++20 zero-allocation binary parser + Lua Wireshark dissector verified against `tshark` under ASan/UBSan CI
 
 </details>
