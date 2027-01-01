@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="438" height="196" viewBox="0 0 438 196" fill="none">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a233a"/>
+      <stop offset="100%" stop-color="#0b0e18"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="none"/>
+      <rect y="2" width="4" height="2" fill="#000000" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <!-- Window outer fill & 2px Win95 bevel -->
+  <rect width="438" height="196" fill="#121320"/>
+  <rect x="0" y="0" width="438" height="2" fill="#273047"/>
+  <rect x="0" y="0" width="2" height="196" fill="#273047"/>
+  <rect x="0" y="194" width="438" height="2" fill="#06070c"/>
+  <rect x="436" y="0" width="2" height="196" fill="#06070c"/>
+
+  <!-- Titlebar -->
+  <rect x="2" y="2" width="434" height="26" fill="url(#tb)"/>
+  <rect x="2" y="27" width="434" height="1" fill="#273047"/>
+  <rect x="11" y="11" width="7" height="7" fill="#ff2a6d"/>
+  <text x="25" y="19" fill="#cbd5e1" font-size="11.5" font-weight="700">PROJECTS // SHIPPED &amp; NEXT</text>
+  <rect x="344" y="6" width="84" height="17" fill="#210d17" stroke="#ff2a6d" stroke-width="1"/>
+  <text x="386.0" y="18" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">C++20 · MIT</text>
+
+  <!-- Inset panel -->
+  <rect x="10" y="34" width="418" height="152" fill="#080a10"/>
+  <rect x="10" y="34" width="418" height="2" fill="#040508"/>
+  <rect x="10" y="34" width="2" height="152" fill="#040508"/>
+  <rect x="10" y="184" width="418" height="2" fill="#273047"/>
+  <rect x="426" y="34" width="2" height="152" fill="#273047"/>
+
+  <!-- Tag pill & repo scope -->
+  <rect x="22" y="44" width="86" height="18" fill="#210d17" stroke="#ff2a6d" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="65.0" y="56.5" fill="#ff2a6d" font-size="10" font-weight="700" text-anchor="middle">OPEN SOURCE</text>
+  <text x="416" y="56.5" fill="#64748b" font-size="10" text-anchor="end">github.com/Sagah123</text>
+
+  <!-- Technical highlights -->
+  <text x="22" y="81" fill="#ff2a6d" font-size="11" font-weight="700">&gt;</text>
+  <text x="35" y="81" font-size="11"><tspan fill="#e2e8f0">WireSpec&#160;</tspan><tspan fill="#fcee0a" font-weight="700">[BUILDING]</tspan><tspan fill="#e2e8f0">: TOML -&gt; C++20 + Lua</tspan></text>
+  <text x="35" y="100" font-size="11"><tspan fill="#94a3b8">zero-alloc parser == tshark ASan/UBSan CI</tspan></text>
+  <text x="22" y="119" fill="#ff2a6d" font-size="11" font-weight="700">&gt;</text>
+  <text x="35" y="119" font-size="11"><tspan fill="#e2e8f0">Chip-8-emulator: C++20 / SDL3 / CMake VM</tspan></text>
+  <text x="22" y="138" fill="#ff2a6d" font-size="11" font-weight="700">&gt;</text>
+  <text x="35" y="138" font-size="11"><tspan fill="#e2e8f0">dota2-auto-accept: Win32 GDI ROI + C++20 CI</tspan></text>
+
+  <!-- Footer status bar -->
+  <line x1="22" y1="154" x2="416" y2="154" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <rect x="22" y="166" width="5" height="5" fill="#94a3b8"/>
+  <text x="32" y="172" fill="#94a3b8" font-size="10" font-weight="700">EXTENSIBLE SLOT</text>
+  <text x="416" y="172" fill="#00f0ff" font-size="10" font-weight="700" text-anchor="end">ALL REPOS -&gt;</text>
+
+  <!-- CRT scanlines -->
+  <rect x="12" y="36" width="414" height="148" fill="url(#scan)"/>
+</svg>

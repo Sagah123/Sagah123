@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="438" height="196" viewBox="0 0 438 196" fill="none">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a233a"/>
+      <stop offset="100%" stop-color="#0b0e18"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="none"/>
+      <rect y="2" width="4" height="2" fill="#000000" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <!-- Window outer fill & 2px Win95 bevel -->
+  <rect width="438" height="196" fill="#121320"/>
+  <rect x="0" y="0" width="438" height="2" fill="#273047"/>
+  <rect x="0" y="0" width="2" height="196" fill="#273047"/>
+  <rect x="0" y="194" width="438" height="2" fill="#06070c"/>
+  <rect x="436" y="0" width="2" height="196" fill="#06070c"/>
+
+  <!-- Titlebar -->
+  <rect x="2" y="2" width="434" height="26" fill="url(#tb)"/>
+  <rect x="2" y="27" width="434" height="1" fill="#273047"/>
+  <rect x="11" y="11" width="7" height="7" fill="#10b981"/>
+  <text x="25" y="19" fill="#cbd5e1" font-size="11.5" font-weight="700">MERGED // CLI &amp; HARDWARE</text>
+  <rect x="376" y="6" width="52" height="17" fill="#082018" stroke="#10b981" stroke-width="1"/>
+  <text x="402.0" y="18" fill="#10b981" font-size="10" font-weight="700" text-anchor="middle">MERGED</text>
+
+  <!-- Inset panel -->
+  <rect x="10" y="34" width="418" height="152" fill="#080a10"/>
+  <rect x="10" y="34" width="418" height="2" fill="#040508"/>
+  <rect x="10" y="34" width="2" height="152" fill="#040508"/>
+  <rect x="10" y="184" width="418" height="2" fill="#273047"/>
+  <rect x="426" y="34" width="2" height="152" fill="#273047"/>
+
+  <!-- Tag pill & repo scope -->
+  <rect x="22" y="44" width="106" height="18" fill="#082018" stroke="#10b981" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="75.0" y="56.5" fill="#10b981" font-size="10" font-weight="700" text-anchor="middle">ODIN · STM32H7</text>
+  <text x="416" y="56.5" fill="#64748b" font-size="10" text-anchor="end">Hyperloop-UPV</text>
+
+  <!-- Technical highlights -->
+  <text x="22" y="81" fill="#10b981" font-size="11" font-weight="700">&gt;</text>
+  <text x="35" y="81" font-size="11"><tspan fill="#e2e8f0">Hyper-fw-cli #1 (Odin v0.3.0): hyper clean</tspan></text>
+  <text x="35" y="100" font-size="11"><tspan fill="#94a3b8">arena temp_allocator + git sparse-checkout</tspan></text>
+  <text x="22" y="119" fill="#10b981" font-size="11" font-weight="700">&gt;</text>
+  <text x="35" y="119" font-size="11"><tspan fill="#e2e8f0">ST-LIB #689 (STM32H7): TIMx-&gt;CCRx PWM fix</tspan></text>
+  <text x="35" y="138" font-size="11"><tspan fill="#94a3b8">compile-time if constexpr channel reader</tspan></text>
+
+  <!-- Footer status bar -->
+  <line x1="22" y1="154" x2="416" y2="154" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <rect x="22" y="166" width="5" height="5" fill="#10b981"/>
+  <text x="32" y="172" fill="#10b981" font-size="10" font-weight="700">UPSTREAM MERGED</text>
+  <text x="416" y="172" fill="#00f0ff" font-size="10" font-weight="700" text-anchor="end">CLICK TO VIEW PR -&gt;</text>
+
+  <!-- CRT scanlines -->
+  <rect x="12" y="36" width="414" height="148" fill="url(#scan)"/>
+</svg>
