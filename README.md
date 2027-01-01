@@ -46,7 +46,7 @@
 #### Personal Systems &amp; Tooling Repositories
 
 - [Sagah123/Chip-8-emulator](https://github.com/Sagah123/Chip-8-emulator) — C++20 / SDL3 / CMake CHIP-8 virtual machine
-- [Sagah123/dota2-auto-accept](https://github.com/Sagah123/dota2-auto-accept) — Win32 GDI ROI detector + C++20 CI
+- [Sagah123/dota2-auto-accept](https://github.com/Sagah123/dota2-auto-accept) — Win32 API utility (C++)
 - **WireSpec** *(building)* — TOML &rarr; C++20 zero-allocation binary parser + Lua Wireshark dissector verified against `tshark` under ASan/UBSan CI
 
 </details>

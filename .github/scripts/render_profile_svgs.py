@@ -237,7 +237,7 @@ SHOWCASE_CARDS: list[ShowcaseCard] = [
             "> WireSpec [BUILDING]: TOML -> C++20 + Lua",
             "  zero-alloc parser == tshark ASan/UBSan CI",
             "> Chip-8-emulator: C++20 / SDL3 / CMake VM",
-            "> dota2-auto-accept: Win32 GDI ROI + C++20 CI",
+            "> dota2-auto-accept: Win32 API utility (C++)",
         ),
         status_text="EXTENSIBLE SLOT",
         status_color=TEXT_MUTED,
