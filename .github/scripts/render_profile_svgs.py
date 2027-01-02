@@ -112,6 +112,32 @@ BTN_PRS_CONFIG = {
     "width": 176,
     "height": 40,
     "label": "ST-LIB PRs",
+    "icon": "pr_merge",
+    "icon_x": 33,
+    "text_x": 59,
+    "crisp_edges": True,
+}
+
+BTN_TELEGRAM_CONFIG = {
+    "filename": "btn_telegram.svg",
+    "width": 218,
+    "height": 40,
+    "label": "TELEGRAM // @sagah84",
+    "icon": "telegram",
+    "icon_x": 14,
+    "text_x": 38,
+    "crisp_edges": False,
+}
+
+BTN_LINKEDIN_CONFIG = {
+    "filename": "btn_linkedin.svg",
+    "width": 140,
+    "height": 40,
+    "label": "LINKEDIN",
+    "icon": "linkedin",
+    "icon_x": 22,
+    "text_x": 48,
+    "crisp_edges": True,
 }
 
 # 12 tools -> 4 rows x 3 columns (888x286)
@@ -237,7 +263,6 @@ SHOWCASE_CARDS: list[ShowcaseCard] = [
             "> Chip-8-emulator: C++20 / SDL3 / CMake VM",
             "  35+ opcodes, 500 Hz CPU + 60 Hz timers",
             "> dota2-auto-accept: Win32 API utility (C++)",
-            "> More projects in progress...",
         ),
         status_text="ACTIVE REPOS",
         status_color=TEXT_MUTED,
@@ -383,6 +408,19 @@ PIXEL_ICONS: dict[str, str] = {
     <rect x="6" y="1" width="1" height="1" fill="#8ef9ff"/>
     <rect x="6" y="4" width="1" height="1" fill="#8ef9ff"/>
     <rect x="7" y="2" width="2" height="1" fill="#8ef9ff"/>""",
+    "telegram": """    <polygon points="15,2 1,7.5 5.4,9.4 13.4,4.2" fill="#8ef9ff"/>
+    <polygon points="15,2 5.4,9.4 6.6,13.6 8.3,10.8" fill="#0088aa"/>
+    <polygon points="15,2 7.2,10.1 12.6,14" fill="#00f0ff"/>
+    <polygon points="5.4,9.4 6.6,13.6 7.5,10.2" fill="#00b4d8"/>""",
+    "linkedin": """    <rect x="2" y="1" width="12" height="14" fill="#00f0ff"/>
+    <rect x="1" y="2" width="14" height="12" fill="#00f0ff"/>
+    <rect x="2" y="1" width="12" height="1" fill="#8ef9ff"/>
+    <rect x="2" y="14" width="12" height="1" fill="#00b4d8"/>
+    <rect x="3" y="3" width="2" height="2" fill="#121320"/>
+    <rect x="3" y="6" width="2" height="6" fill="#121320"/>
+    <rect x="7" y="6" width="2" height="6" fill="#121320"/>
+    <rect x="9" y="6" width="3" height="2" fill="#121320"/>
+    <rect x="11" y="7" width="2" height="5" fill="#121320"/>""",
 }
 
 
@@ -535,12 +573,15 @@ def render_terminal_svg(cfg: dict) -> str:
 """
 
 
-def render_btn_prs_svg(cfg: dict) -> str:
-    """Render assets/btn_prs.svg (176x40) matching btn_repos.svg & btn_telegram.svg."""
+def render_btn_svg(cfg: dict) -> str:
+    """Render a Win95 Neon Cyan CRT action button SVG."""
     w = cfg["width"]
     h = cfg["height"]
     label = xml_escape(cfg["label"])
-    icon = PIXEL_ICONS["pr_merge"]
+    icon = PIXEL_ICONS[cfg["icon"]]
+    icon_x = cfg["icon_x"]
+    text_x = cfg["text_x"]
+    shape_attr = ' shape-rendering="crispEdges"' if cfg.get("crisp_edges", True) else ""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
   <style>
     text {{ font-family: {FONT_STACK}; }}
@@ -550,10 +591,10 @@ def render_btn_prs_svg(cfg: dict) -> str:
   <rect x="0" y="0" width="2" height="{h}" fill="{BEVEL_BTN_LIGHT}"/>
   <rect x="0" y="{h - 2}" width="{w}" height="2" fill="{BEVEL_DARK}"/>
   <rect x="{w - 2}" y="0" width="2" height="{h}" fill="{BEVEL_DARK}"/>
-  <g transform="translate(33, 12)" shape-rendering="crispEdges">
+  <g transform="translate({icon_x}, 12)"{shape_attr}>
 {icon}
   </g>
-  <text x="59" y="25" fill="{TEXT_BRIGHT}" font-size="13" font-weight="700">{label}</text>
+  <text x="{text_x}" y="25" fill="{TEXT_BRIGHT}" font-size="13" font-weight="700">{label}</text>
 </svg>
 """
 
@@ -746,7 +787,9 @@ def main() -> int:
 
     outputs: dict[str, str] = {
         "terminal.svg": render_terminal_svg(TERMINAL_CONFIG),
-        BTN_PRS_CONFIG["filename"]: render_btn_prs_svg(BTN_PRS_CONFIG),
+        BTN_PRS_CONFIG["filename"]: render_btn_svg(BTN_PRS_CONFIG),
+        BTN_TELEGRAM_CONFIG["filename"]: render_btn_svg(BTN_TELEGRAM_CONFIG),
+        BTN_LINKEDIN_CONFIG["filename"]: render_btn_svg(BTN_LINKEDIN_CONFIG),
         "tools_grid.svg": render_tools_grid_svg(TOOLS_CONFIG),
     }
     for card in SHOWCASE_CARDS:

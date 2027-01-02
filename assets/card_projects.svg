@@ -45,8 +45,6 @@
   <text x="35" y="100" font-size="11"><tspan fill="#94a3b8">35+ opcodes, 500 Hz CPU + 60 Hz timers</tspan></text>
   <text x="22" y="119" fill="#ff2a6d" font-size="11" font-weight="700">&gt;</text>
   <text x="35" y="119" font-size="11"><tspan fill="#e2e8f0">dota2-auto-accept: Win32 API utility (C++)</tspan></text>
-  <text x="22" y="138" fill="#ff2a6d" font-size="11" font-weight="700">&gt;</text>
-  <text x="35" y="138" font-size="11"><tspan fill="#e2e8f0">More projects in progress...</tspan></text>
 
   <!-- Footer status bar -->
   <line x1="22" y1="154" x2="416" y2="154" stroke="#1e293b" stroke-dasharray="4 4"/>
